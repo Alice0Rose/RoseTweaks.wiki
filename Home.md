@@ -1,1 +1,1 @@
-Welcome to the RoseTweaks wiki!
+This wiki documents the all the fixes, changes, tweaks, rebalances, and new features for all of the Rose Tweaks mods. Each mod has its own page, and since some mods exist for multiple versions, make sure you select the right version of the mod you are looking into :)
