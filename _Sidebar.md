@@ -9,7 +9,7 @@
 ### [No Cosmic Storms](https://github.com/Alice0Rose/RoseTweaks/wiki/No-Cosmic-Storms)
 
 # v3.14 Legacy Versions
-### [Rose Tweaks]()
+### [Rose Tweaks](https://github.com/Alice0Rose/RoseTweaks/wiki/Rose-Tweaks-(v3.14))
 ### [Auto-Upgrade Buildings](https://github.com/Alice0Rose/RoseTweaks/wiki/Auto%E2%80%90Upgrade-Buildings-(v3.14))
 ### [Bad Crisis, No Hyper Relay](https://github.com/Alice0Rose/RoseTweaks/wiki/Bad-Crisis,-No-Hyper-Relay-(v3.14))
 ### [Game Speed Scaling](https://github.com/Alice0Rose/RoseTweaks/wiki/Game-Speed-Scaling-(v3.14))
