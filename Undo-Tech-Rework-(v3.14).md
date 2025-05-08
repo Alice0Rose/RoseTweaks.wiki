@@ -1,4 +1,4 @@
-# Undoes most of the changes that were part of the 3.11 Eridanus tech rework/rebalance ʕ•ᴥ•ʔ
+### Undoes most of the changes that were part of the 3.11 Eridanus tech rework/rebalance ʕ•ᴥ•ʔ
 
 # Changes include:
 - Empires size effect on tech is brought back to 50% of what the effect on traditions is
