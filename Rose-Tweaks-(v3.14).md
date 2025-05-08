@@ -138,6 +138,7 @@ interface\ship_designer.gui
 
 ### Files Containing Overridden Vanilla Content
 common\armies\~rose__OVERRIDE__01_assault_armies.txt
+
 common\ascension_perks\~rose__OVERRIDE__ascension_perks.txt
 common\astral_actions\~rose__OVERRIDE__astral_planes_actions.txt
 common\buildings\~rose__OVERRIDE__02_government_buildings.txt
