@@ -1,6 +1,7 @@
-### Undoes most of the changes that were part of the 3.11 Eridanus tech rework/rebalance ʕ•ᴥ•ʔ
+# Features
+Undoes most of the changes that were part of the 3.11 Eridanus tech rework/rebalance ʕ•ᴥ•ʔ
 
-# Changes include:
+Changes include:
 - Empires size effect on tech is brought back to 50% of what the effect on traditions is
 - Research and related jobs have +1 to their base research production
 - The 9 (3 per tech category) techs that give +20% researcher output to their corresponding type are back
