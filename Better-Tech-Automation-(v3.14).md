@@ -9,5 +9,5 @@ The edicts will also only show up once you have the ability to research the tech
 Because of the way this mod works, it has to override every technologies that the edicts affect (by default, all the infinite repeatables and the Cosmogenesis level 5 entry tech). This means the mod requires a patch mod to work with other mods that modify these technologies or add other technologies. Below are some I have already created for my own mods and mods I regularly play with, which can be used as a template for creating your own patch mods :)
 
 # Compatibility Patches
-- Rose Tweaks Patch
-- Gigastructural Engineering Patch
+- [Rose Tweaks Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3394681431)
+- [Gigastructural Engineering Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3239568814)
