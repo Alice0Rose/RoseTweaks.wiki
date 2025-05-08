@@ -122,3 +122,105 @@
 ### L-Cluster Lockdown Project
 - Adds a special project to the L-Gate in Terminal Egress if a country has control of Terminal Egress and at least one other system with an L-Gate
 - Finishing this project lets the country choose one of the L-Gates under their control to leave open, and then destroys all other L-Gates
+
+# Compatibility
+### Full File Overrides
+common\inline_scripts\districts\habitat_housing_job_swaps.txt
+common\inline_scripts\grand_archive\mutations\camouflage\camouflage_mutation.txt
+common\inline_scripts\grand_archive\mutations\component_dynamic_cost.txt
+common\inline_scripts\pop_categories\trait_production.txt
+common\inline_scripts\pop_categories\trait_upkeep.txt
+common\traits\04_species_traits.txt
+common\traits\09_ascension_traits.txt
+common\traits\10_paragon_traits.txt
+gfx\interface\icons\traits\trait_robot_immortality.dds
+interface\ship_designer.gui
+
+### Files Containing Overridden Vanilla Content
+common\armies\~rose__OVERRIDE__01_assault_armies.txt
+common\ascension_perks\~rose__OVERRIDE__ascension_perks.txt
+common\astral_actions\~rose__OVERRIDE__astral_planes_actions.txt
+common\buildings\~rose__OVERRIDE__02_government_buildings.txt
+common\buildings\~rose__OVERRIDE__12_event_buildings.txt
+common\colony_types\~rose__OVERRIDE__00_colony_types.txt
+common\component_templates\!rose__OVERRIDE__00_utilities_aux.txt
+common\component_templates\!rose__OVERRIDE__00_utilities_roles_space_fauna.txt
+common\component_templates\!rose__OVERRIDE__00_utilities_shields.txt
+common\component_templates\!rose__OVERRIDE__00_weapons_critters_amoeba.txt
+common\component_templates\!rose__OVERRIDE__00_weapons_critters_voidworms.txt
+common\component_templates\!rose__OVERRIDE__01_mutation_unique_components.txt
+common\component_templates\!rose__OVERRIDE__01_mutation_utilities_components.txt
+common\council_agendas\~rose__OVERRIDE__01_council_agendas_traditions.txt
+common\council_agendas\~rose__OVERRIDE__02_council_agendas_ascensions.txt
+common\decisions\~rose__OVERRIDE__12_machine_age_decisions.txt
+common\defines\~rose__OVERRIDE__00_defines.txt
+common\game_rules\~rose__OVERRIDE__00_rules.txt
+common\global_ship_designs\!rose__OVERRIDE__space_monster_designs.txt
+common\governments\authorities\~rose__OVERRIDE__authorities.txt
+common\governments\civics\~rose__OVERRIDE__00_civics.txt
+common\governments\civics\~rose__OVERRIDE__00_origins.txt
+common\governments\civics\~rose__OVERRIDE__02_gestalt_civics.txt
+common\governments\civics\~rose__OVERRIDE__03_corporate_civics.txt
+common\governments\councilors\~rose__OVERRIDE__00_councilors.txt
+common\mutations\~rose__OVERRIDE__unique_mutations.txt
+common\opinion_modifiers\~rose__OVERRIDE__00_opinion_modifiers.txt
+common\personalities\~rose__OVERRIDE__00_personalities.txt
+common\planet_classes\~rose__OVERRIDE__00_planet_classes.txt
+common\policies\~rose__OVERRIDE__00_policies.txt
+common\pop_jobs\~rose__OVERRIDE__13_machine_age_jobs.txt
+common\scripted_triggers\~rose__OVERRIDE__00_scripted_triggers.txt
+common\scripted_triggers\~rose__OVERRIDE__00_scripted_triggers_ai.txt
+common\scripted_triggers\~rose__OVERRIDE__00_scripted_triggers_overlord.txt
+common\scripted_variables\!rose__OVERRIDE__00_scripted_variables.txt
+common\scripted_variables\!rose__OVERRIDE__07_scripted_variables_machine_age.txt
+common\section_templates\!rose__OVERRIDE__grand_archive.txt
+common\ship_sizes\~rose__OVERRIDE__02_event_ships.txt
+common\ship_sizes\~rose__OVERRIDE__07_space_monsters.txt
+common\ship_sizes\~rose__OVERRIDE__12_psionic.txt
+common\ship_sizes\~rose__OVERRIDE__juggernauts.txt
+common\situations\~rose__OVERRIDE__08_machine_age_situations.txt
+common\special_projects\!rose__OVERRIDE__04_projects_machine_age.txt
+common\static_modifiers\!rose__OVERRIDE__05_static_modifiers_utopia.txt
+common\static_modifiers\!rose__OVERRIDE__22_static_modifiers_machine_age.txt
+common\technology\~rose__OVERRIDE__00_eng_tech.txt
+common\technology\~rose__OVERRIDE__00_soc_tech.txt
+common\technology\~rose__OVERRIDE__00_soc_tech_repeatable.txt
+common\technology\~rose__OVERRIDE__00_synthetic_dawn_tech.txt
+common\trade_conversions\~rose__OVERRIDE__00_trade_conversions.txt
+common\traditions\~rose__OVERRIDE__00_aptitude.txt
+common\traditions\~rose__OVERRIDE__01_genetics.txt
+common\traditions\~rose__OVERRIDE__01_nanotech.txt
+common\traditions\~rose__OVERRIDE__01_synthetics.txt
+events\!rose__OVERRIDE__aquatics_events.txt
+events\!rose__OVERRIDE__colony_events_1.txt
+events\!rose__OVERRIDE__country_events_2.txt
+events\!rose__OVERRIDE__grand_archive_events.txt
+events\!rose__OVERRIDE__leviathans_events_2.txt
+events\!rose__OVERRIDE__machine_age_events_2.txt
+events\!rose__OVERRIDE__machine_age_situation_events_2.txt
+events\!rose__OVERRIDE__nemesis_emperor_events.txt
+events\!rose__OVERRIDE__origin_events_3.txt
+events\!rose__OVERRIDE__origin_events_machine_age.txt
+events\!rose__OVERRIDE__origin_events_paragon.txt
+events\!rose__OVERRIDE__plantoid_events.txt
+events\!rose__OVERRIDE__utopia_on_action_events.txt
+events\!rose__OVERRIDE__utopia_shroud_events.txt
+localisation\replace\~rose__OVERRIDE__aquatics_l_english.yml
+localisation\replace\~rose__OVERRIDE__civic_and_origin_concepts_l_english.yml
+localisation\replace\~rose__OVERRIDE__federations_anniversary_l_english.yml
+localisation\replace\~rose__OVERRIDE__federations_l_english.yml
+localisation\replace\~rose__OVERRIDE__l_english.yml
+localisation\replace\~rose__OVERRIDE__machine_age_l_english.yml
+localisation\replace\~rose__OVERRIDE__paragon_3_l_english.yml
+localisation\replace\~rose__OVERRIDE__paragon_l_english.yml
+localisation\replace\~rose__OVERRIDE__plantoids_l_english.yml
+localisation\replace\~rose__OVERRIDE__technology_l_english.yml
+localisation\replace\~rose__OVERRIDE__traditions_l_english.yml
+
+### Additional Linked But Not Overridden Files
+common\component_templates\00_strike_craft.txt
+common\component_templates\00_weapons_archaeotechnology.txt
+- Player-usable strike craft (except Amoeba and Scourge) are copied into common\component_templates\!rose_no_pd_strike_craft.txt with their weapon type set to "instant"
+
+common\technology\00_fallen_empire_tech.txt
+- Building techs are copied into common\technology\~rose_fallen_empire_tech.txt with different ids and weight modifiers
