@@ -23,7 +23,3 @@ Notably, technology and tradition costs are NOT affected, as they can be adjuste
 
 # Compatibility
 This mod does not override or modify any vanilla files, so it should be compatible with all other mods :)
-
-# Source Code and Wiki
-[url=https://github.com/Alice0Rose/RoseTweaks] Source Code [/url]
-[url=https://github.com/Alice0Rose/RoseTweaks/wiki] Wiki [/url]
