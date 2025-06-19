@@ -39,7 +39,5 @@ Because of the way this mod works, it has to override all technologies that the 
 - tech_repeatable_weapon_type_strike_craft_fire_rate
 
 To work with other mods that modify these technologies or add their own repeatable technologies, a patch mod is required. Below are some I have already created for my own mods and mods I regularly play with, which can be used as a template for creating your own patch mods :)
-
-[Better Tech Automation (Rose Tweaks Patch)](https://steamcommunity.com/sharedfiles/filedetails/?id=3394682430)
-
-[Better Tech Automation (Gigastructural Engineering Patch)](https://steamcommunity.com/sharedfiles/filedetails/?id=3394682592)
+- [Rose Tweaks Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3394682430)
+- [Gigastructural Engineering Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3394682592)
