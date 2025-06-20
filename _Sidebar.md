@@ -6,7 +6,7 @@
 ### [Defender of the Galaxy Crisis](https://github.com/Alice0Rose/RoseTweaks/wiki/Defender-of-the-Galaxy-Crisis)
 ### [Game Speed Scaling](https://github.com/Alice0Rose/RoseTweaks/wiki/Game-Speed-Scaling)
 ### [More Tradition Slots T9-A12](https://github.com/Alice0Rose/RoseTweaks/wiki/More-Tradition-Slots-T9%E2%80%90A12)
-### [More Tradition Slots T12-A16](https://github.com/Alice0Rose/RoseTweaks/wiki/More-Tradition-Slots-T12%E2%80%90A16)
+### [More Tradition Slots T12-A15](https://github.com/Alice0Rose/RoseTweaks/wiki/More-Tradition-Slots-T12%E2%80%90A15)
 ### [No Cosmic Storms](https://github.com/Alice0Rose/RoseTweaks/wiki/No-Cosmic-Storms)
 ### [No More Starting Events](https://github.com/Alice0Rose/RoseTweaks/wiki/No-More-Starting-Events)
 ### [Reworked Nanotech Ascension](https://github.com/Alice0Rose/RoseTweaks/wiki/Reworked-Nanotech-Ascension)
