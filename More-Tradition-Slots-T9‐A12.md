@@ -1,1 +1,17 @@
-uwu
+# Features
+Allows a total of 9 tradition slots and 12 ascension perks (2 obtained through a repeatable society tech)! \o/
+
+12 Tradition and 15 Ascension Perk Version: https://steamcommunity.com/sharedfiles/filedetails/?id=3385410973
+
+# Compatibility
+This mod overwrites a few defines, a scripted variable, and the tradition interface ui, which are listed below. There shouldn't be any issue with other mods unless they add tradition slots or ascension perk slots :)
+
+common\defines\00_defines.txt
+- ASCENSION_PERKS_SLOTS
+- TRADITION_CATEGORIES_MAX
+
+common\scripted_variables\07_scripted_variables_machine_age.txt
+- max_tradition_trees
+
+interface\topbar_traditions_view.gui
+- FULL OVERRIDE
