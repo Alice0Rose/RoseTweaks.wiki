@@ -5,14 +5,14 @@
 ### [Better Tech Automation](https://github.com/Alice0Rose/RoseTweaks/wiki/Better-Tech-Automation)
 ### [Defender of the Galaxy Crisis](https://github.com/Alice0Rose/RoseTweaks/wiki/Defender-of-the-Galaxy-Crisis)
 ### [Game Speed Scaling](https://github.com/Alice0Rose/RoseTweaks/wiki/Game-Speed-Scaling)
+### [Juggernaut Rework](https://github.com/Alice0Rose/RoseTweaks/wiki/Juggernaut-Rework)
 ### [More Tradition Slots T9-A12](https://github.com/Alice0Rose/RoseTweaks/wiki/More-Tradition-Slots-T9%E2%80%90A12)
 ### [More Tradition Slots T12-A15](https://github.com/Alice0Rose/RoseTweaks/wiki/More-Tradition-Slots-T12%E2%80%90A15)
+### [Nanotech Ascension Improvements](https://github.com/Alice0Rose/RoseTweaks/wiki/Nanotech-Ascension-Improvements)
 ### [No Cosmic Storms](https://github.com/Alice0Rose/RoseTweaks/wiki/No-Cosmic-Storms)
 ### [No More Starting Events](https://github.com/Alice0Rose/RoseTweaks/wiki/No-More-Starting-Events)
-### [Reworked Nanotech Ascension](https://github.com/Alice0Rose/RoseTweaks/wiki/Reworked-Nanotech-Ascension)
-### [Reworked Space Fauna](https://github.com/Alice0Rose/RoseTweaks/wiki/Reworked-Space-Fauna)
+### [Space Fauna Improvements](https://github.com/Alice0Rose/RoseTweaks/wiki/Space-Fauna-Improvements)
 ### [Universal Assimilation](https://github.com/Alice0Rose/RoseTweaks/wiki/Universal-Assimilation)
-### [Useful Juggernaut](https://github.com/Alice0Rose/RoseTweaks/wiki/Useful-Juggernaut)
 
 # v3.14 Legacy Versions
 ### [Rose Tweaks](https://github.com/Alice0Rose/RoseTweaks/wiki/Rose-Tweaks-(v3.14))
