@@ -21,6 +21,7 @@
 ### [Better Tech Automation](https://github.com/Alice0Rose/RoseTweaks/wiki/Better-Tech-Automation-(v3.14))
 ### [Game Speed Scaling](https://github.com/Alice0Rose/RoseTweaks/wiki/Game-Speed-Scaling-(v3.14))
 ### [Genesis Guides Rebalance](https://github.com/Alice0Rose/RoseTweaks/wiki/Genesis-Guides-Rebalance-(v3.14))
+### [Juggernaut Rework](https://github.com/Alice0Rose/RoseTweaks/wiki/Juggernaut-Rework-(v3.14))
 ### [More Tradition Slots T9-A12](https://github.com/Alice0Rose/RoseTweaks/wiki/More-Tradition-Slots-T9%E2%80%90A12-(v3.14))
 ### [More Tradition Slots T12-A15](https://github.com/Alice0Rose/RoseTweaks/wiki/More-Tradition-Slots-T12%E2%80%90A15-(v3.14))
 ### [No Cosmic Storms](https://github.com/Alice0Rose/RoseTweaks/wiki/No-Cosmic-Storms-(v3.14))
