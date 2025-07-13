@@ -9,7 +9,7 @@
 ### [More Tradition Slots T9-A12](https://github.com/Alice0Rose/RoseTweaks/wiki/More-Tradition-Slots-T9%E2%80%90A12)
 ### [More Tradition Slots T12-A15](https://github.com/Alice0Rose/RoseTweaks/wiki/More-Tradition-Slots-T12%E2%80%90A15)
 ### [Nanotech Ascension Improvements](https://github.com/Alice0Rose/RoseTweaks/wiki/Nanotech-Ascension-Improvements)
-### [No Cosmic Storms](https://github.com/Alice0Rose/RoseTweaks/wiki/No-Cosmic-Storms)
+### [Reworked Cosmic Storms](https://github.com/Alice0Rose/RoseTweaks/wiki/Reworked-Cosmic-Storms)
 ### [No More Starting Events](https://github.com/Alice0Rose/RoseTweaks/wiki/No-More-Starting-Events)
 ### [Space Fauna Improvements](https://github.com/Alice0Rose/RoseTweaks/wiki/Space-Fauna-Improvements)
 ### [Universal Assimilation](https://github.com/Alice0Rose/RoseTweaks/wiki/Universal-Assimilation)
