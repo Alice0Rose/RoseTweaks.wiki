@@ -3,6 +3,8 @@ This mod allows you to take the Defender of the Galaxy ascension perk along side
 
 Note that you will lose the +200 opinion modifier from the Defender of the Galaxy ascension perk if you become a crisis :o 
 
+This mod also removes the ethical conflicts from the player crises, as these "crises" could just be tools you use to further your peaceful ways...right? o.o
+
 # Compatibility
 This mod overrides the Defender of the Galaxy and all crisis ascension perks along with the description for the Defender of the Galaxy ascension perk (listed below), so it should generally be compatible with other mods :) If a mod adds its own crisis and adds a modifier to Defender of the Galaxy for extra damage against that crisis, that damage modifier would have to be added to this mod (this is already done for Gigastructures).
 
