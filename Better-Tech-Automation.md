@@ -38,6 +38,5 @@ Because of the way this mod works, it has to override all technologies that the 
 - tech_repeatable_weapon_type_strike_craft_fire_damage
 - tech_repeatable_weapon_type_strike_craft_fire_rate
 
-To work with other mods that modify these technologies or add their own repeatable technologies, a patch mod is required. Below are some I have already created for my own mods and mods I regularly play with, which can be used as a template for creating your own patch mods :)
-- [Rose Tweaks Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3394682430)
+To work with other mods that modify these technologies or add their own repeatable technologies, a patch mod or two-sided detection code is required. Below is one I've already created for Gigastructures, which can be used as a template for creating your own patch mods :)
 - [Gigastructural Engineering Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3394682592)
