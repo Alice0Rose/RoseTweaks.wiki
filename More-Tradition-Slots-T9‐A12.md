@@ -1,5 +1,5 @@
 # Features
-Allows a total of 9 tradition slots and 12 ascension perks (2 obtained through a repeatable society tech)! \o/
+Allows a total of 9 tradition slots and 12 ascension perks (2 obtained through a repeatable society tech)! \o/ The planetary ascension maximum is also increased to 14 to match the ascension perk increase :)
 
 12 Tradition and 15 Ascension Perk Version: https://steamcommunity.com/sharedfiles/filedetails/?id=3385410973
 
