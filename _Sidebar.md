@@ -1,5 +1,6 @@
 # Current Version
 ### [Rose Tweaks](https://github.com/Alice0Rose/RoseTweaks/wiki/Rose-Tweaks)
+### [Ascension Trait Fix](https://github.com/Alice0Rose/RoseTweaks/wiki/Ascension-Trait-Fix)
 ### [Auto-Upgrade Buildings](https://github.com/Alice0Rose/RoseTweaks/wiki/Auto%E2%80%90Upgrade-Buildings)
 ### [Bad Crisis, No Hyper Relay](https://github.com/Alice0Rose/RoseTweaks/wiki/Bad-Crisis,-No-Hyper-Relay)
 ### [Better Tech Automation](https://github.com/Alice0Rose/RoseTweaks/wiki/Better-Tech-Automation)
