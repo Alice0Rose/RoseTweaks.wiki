@@ -18,7 +18,6 @@
 
 ## Agendas:
 - Leadership Conditioning (Aptitude agenda) removes all negative traits from one of your council members (randomly chosen from the councilors with at least 1 negative trait) when launched
-- Mind over Matter (Psionic tech agenda) gives Zro Distillation after Thought Enforcement
 - Ascension tech agendas are heavily prioritized by AIs, pushing them to complete their ascensions more reliably and quickly than vanilla
 - Psionic Supremacy agenda is available to psionic individualistic machines
 
@@ -38,7 +37,7 @@
 - Fleet command limit repeatable tech gives +50 instead of +20 and has 10 levels instead of 5
 - Quantum Catapult windup no longer scales based on fleet size, to accommodate for higher command limit
 - Mercenary Enclaves cannot be created by AI empires to reduce lag
-- Behemoths won't enrage when they run into each other if they're in their owners system (listen to your mother and stop fighting you two!!)
+- Behemoths won't enrage when they run into each other if they're in their owner's system (listen to your mother and stop fighting you two!!)
 
 ## Empire Size:
 - Empire size effect on tech is reduced by 25%
@@ -59,7 +58,6 @@
 - Idyllic Bloom gives your species the Bloomed trait from the start of the game and the Gaiaseeder blooms pops yearly and blooms more pops (also the message lasts less time to be less spammy lol)
 - Crusader Spirit gives +1 Unity from Soldiers
 - Sovereign Guardianship no longer requires the Militarist ethic, only requiring not being Fanatic Pacifist
-- Obsessional Directive quota no longer scales with difficulty
 - Superstitious Beliefs civic can now be removed if you have over 1000 of each science category
 - Superstitious Beliefs civic can't snipe your leaders with Bad Luck Event 6 anymore 
 - Tankbound has its portrait restrictions lifted to allow any necroid, toxoid, or aquatic and it no longer stops working if you synthetically ascended
