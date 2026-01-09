@@ -9,6 +9,7 @@
 ### [Juggernaut Rework](https://github.com/Alice0Rose/RoseTweaks/wiki/Juggernaut-Rework)
 ### [More Tradition Slots T9-A12](https://github.com/Alice0Rose/RoseTweaks/wiki/More-Tradition-Slots-T9%E2%80%90A12)
 ### [More Tradition Slots T12-A15](https://github.com/Alice0Rose/RoseTweaks/wiki/More-Tradition-Slots-T12%E2%80%90A15)
+### [More Tradition Slots T33-A36](https://github.com/Alice0Rose/RoseTweaks/wiki/More-Tradition-Slots-T33%E2%80%90A36)
 ### [Nanotech Ascension Improvements](https://github.com/Alice0Rose/RoseTweaks/wiki/Nanotech-Ascension-Improvements)
 ### [No More Starting Events](https://github.com/Alice0Rose/RoseTweaks/wiki/No-More-Starting-Events)
 ### [Reworked Cosmic Storms](https://github.com/Alice0Rose/RoseTweaks/wiki/Reworked-Cosmic-Storms)
