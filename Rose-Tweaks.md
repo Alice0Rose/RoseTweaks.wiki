@@ -1,8 +1,8 @@
-##Armies:
+## Armies:
 - Machine armies (Individualistic and Machine Intelligence) are linked to species, making them affected by species traits.
 - Synthetic empires have access to Individualistic machine armies and associated technologies.
 
-##Ascension Perks:
+## Ascension Perks:
 - Machine empires (gestalt and individualistic) can take Psionic Ascension as their 3rd AP instead of 4th (cus that's stooopid)
 - Galactic Force Projection gives +250 fleet capacity instead of +50.
 - Executive Vigor gives +2 sector size.
@@ -10,30 +10,30 @@
 - Detox reduces terraforming time by 33% and there are twice as many toxic terraforming candidates.
 - Hydrocentric changes the Aquatic trait to buff all jobs instead of just worker jobs while also reducing amenities usage 
 
-##Astral Actions:
+## Astral Actions:
 - Summon Dimensional Fleet can no longer be used by AI empires.
 
-##Components:
+## Components:
 - Added Advanced Bomber Wings (along with versions for bio ships and space fauna) which have equivalent stats to Advanced Strike Craft, but only target enemy ships, ignoring other strike craft. Unlocked alongside tier 3 strike craft with the corresponding tech.
 
-##Agendas:
+## Agendas:
 - Leadership Conditioning (Aptitude agenda) removes all negative traits from one of your council members (randomly chosen from the councilors with at least 1 negative trait) when launched
 - Ascension tech agendas are heavily prioritized by AIs, pushing them to complete their ascensions more reliably and quickly than vanilla
 - Psionic Supremacy agenda is available to psionic individualistic machines
 - Nanotech Unstoppable Swarm agenda includes Nanite Interdictors too
 
-##Decisions:
+## Decisions:
 - The "Abandon Colony" Decision can be used to instantly resettle all pops from a planet (distributed to all other planets), destroy all buildings and districts, and destroy the colony at the cost of Energy Credits and Unity
 - The "Construct Orbital Ring" Decision can be used to construct an orbital ring from the planet's build queue instead of with a construction ship. There are 3 versions for each of the orbital ring tiers
 - The "Create Natural Arcologies" Decision can be used to add most of the features of Ecumonopli to Gaia worlds, Ocean worlds with the Hydrocentric Ascension Perk, Volcanic worlds with the Planet Forgers civic, or any natural world with the Environmentalist Civic
 - "Subsume World" agenda can be used by nanotech empires on their capital now
 
-##Diplomacy:
+## Diplomacy:
 - Vassalization acceptance scales much higher (up to +1000) based on the power difference between empires but 50% more slowly, requiring a significant power difference before vassalization is an option
 - Vassalization acceptance loss scales less with distance, making vassalization across large distances easier
 - AI empires are much less likely to propose secret fealty, reducing spam
 
-##Fleet Management:
+## Fleet Management:
 - Maximum possible command limit raised from 500 to 10000
 - Default command limit raised from 20 to 50 
 - Fleet command limit repeatable tech gives +50 instead of +20 and has 10 levels instead of 5
@@ -42,17 +42,17 @@
 - Behemoths won't enrage when they run into each other if they're in their owner's system (listen to your mother and stop fighting you two!!)
 - Gave Menacing Corvettes access to artillery combat computers
 
-##Empire Size:
+## Empire Size:
 - Empire size effect on tech is reduced by 25%
 
-##Federations:
+## Federations:
 - "A Union of Faith" Level 5 Holy Covenant perk gives +10% pop growth speed and +5% mechanical pop assembly speed instead of +15% pop growth speed and -30% mechanical pop assembly speed
 
-##Elections:
+## Elections:
 - Civic ruler class preferences no longer affect elections
 - Oligarchies and Corporate authorities can select any leader during their election, always including the current ruler
 
-##Civics:
+## Civics:
 - Technocracy gives +1 Unity per researcher
 - Technocracy council position gives +0.05 of each science type per skill level to researchers
 - Shadow Council gives +15% council agenda speed and +50% election term instead of election variance
@@ -67,7 +67,7 @@
 - Environmentalist allows building Natural Arcologies without needing to clear all blockers first
 - Secret Societies now gets a unity bonus from the total number of proxy wars started (up to 10) instead of only the current number active
 
-##Origins:
+## Origins:
 - Origins which spawn other AI empires cannot be selected by randomly generated AI empires
 	- Imperial Fiefdom
 	- Common Ground
@@ -79,27 +79,27 @@
 - Under One Rule ascension event changed from 10-30 years to 15-17 years to trigger
 - Under One Rule English localisation fixed in certain events
 
-##Opinion Modifiers:
+## Opinion Modifiers:
 - Fallen Empires dislike you 5x less for researching their tech if you aren't Cosmogenesis, since you aren't as much of a threat ;)
 
-##Galaxy Generation:
+## Galaxy Generation:
 - All AI personality types have the same probability of being an advanced AI
 
-##Planet Classes:
+## Planet Classes:
 - Gaia Worlds give +10% pop assembly speed (machine and organic)
 - Toxic Worlds can be terraformed directly to Gaia worlds if you have both APs
 
-##Policies:
+## Policies:
 - Added 2 new Mutual Aid trade policies, one for food and one for minerals, which give more of their resource and energy than the default policy (0.3 and 0.3 instead of 0.2, 0.2, and 0.2)
 - Research Focus Policies from taking the Technological Ascendancy ascension perk now give a +100% draw chance and +5% type research speed if specialized
 
-##Jobs:
+## Jobs:
 - Virtual Synthetic pops (but not Full Virtual pops) can be used in the Synthetic Lathe
 
-##Factions:
+## Factions:
 - Factions will now spawn after 2 years for all empires, regardless of if they've made contact with other empires, and will spawn immediately for Parliamentary System or Crowd Sourcing empires
 
-##Techs:
+## Techs:
 - Techs required for ascension will be heavily prioritized for AIs
 - Climate Restoration tech is T3 instead of T4 and is more likely to show up if you have the Adaptability tradition
 - Xenomorph tech no longer requires uplifting tech
@@ -107,15 +107,15 @@
 - Both defense platform repeatables now give partial Deep Space Citadel capacity
 - Added Habitation Module unlock to Agrarian Idyll housing tech, along with the ability to pick the Arcology Project ascension perk (tho this is only usable to create Natural Arcologies, not full Ecumonopli)
 
-##Tooltips:
+## Tooltips:
 - Hovering over valid systems will show the max output of a Dyson Swarm and Nanite Harvester (if Nanotech) if built in the system
 - Orbital habitat tooltip shows the potential districts of each type again (why did they remove this oml)
 
-##Traditions:
+## Traditions:
 - Aptitude reworked to be more viable :)
 - Synthetics gives -15% empire size from pops for Synthetic Virtual empires
 
-##Traits:
+## Traits:
 - Luminary ascension traits are reworked to all be similarly useful :D
 	- Cybernetic: 
 		- Leader pool size +1
@@ -149,15 +149,15 @@
 - Added Hardwired trait for robots which increases resettlement cost by 200% and prevents pops from auto-resettling for +3 trait points
 - Added Nanotech Enhancements trait for the main species and its leaders of nanotech empires
 	
-##Politics:
+## Politics:
 - Egalitarian governments that become Galactic Emperor maintain their ethics
 - Egalitarian and materialist empires that chose to gain a God Emperor via psionic ascension maintain their ethics
 
-##Government:
+## Government:
 - Empires with 2 or more ethics will get an event at the start of the game to choose what their ruler's and homeworld governor's ethic will be
 - For the first 2 years, pops are much more likely to switch ethics
 
-##Ascension:
+## Ascension:
 - Psionic covenant negative side effects no longer can randomly kill your leaders
 - Composer of Strands negative is changed from -2 bio trait picks to:
 	- +25% planetary build cost
@@ -166,9 +166,9 @@
 - Clone Vats now can be upgraded 4 times if you have the Cloning Ascension instead of having to waste 4 building slots on building 4 of them o.O
 - Nanite Harvesters now upgrade at a scaling rate based on midgame and endgame dates instead of a static 5 years (at default dates it's still every 5 years)
 
-##Zones:
+## Zones:
 - Added a full food zone to energy districts on habitats that gives them double the food jobs but no energy jobs
 - Added the basic resource support zones to habitat urban zones
 
-##Fixes:
+## Fixes:
 - Removes the alloy cost and upkeep of T2 Spikespores
