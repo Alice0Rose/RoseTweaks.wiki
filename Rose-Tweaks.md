@@ -7,6 +7,7 @@
 - Galactic Force Projection gives +250 fleet capacity instead of +50.
 - Executive Vigor gives +2 sector size.
 - Transcendent Learning gives +10% leader lifespan.
+- Master Builders gives +1 building queue capacity.
 - Detox reduces terraforming time by 33% and there are twice as many toxic terraforming candidates.
 - Hydrocentric changes the Aquatic trait to buff all jobs instead of just worker jobs while also reducing amenities usage 
 
