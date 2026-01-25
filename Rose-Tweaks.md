@@ -67,6 +67,7 @@
 - Tankbound has its portrait restrictions lifted to allow any necroid, toxoid, or aquatic and it no longer stops working if you synthetically ascended
 - Environmentalist allows building Natural Arcologies without needing to clear all blockers first
 - Secret Societies now gets a unity bonus from the total number of proxy wars started (up to 10) instead of only the current number active
+- Genocidal Civics and Crusader Spirit now give an empire buff after winning a purification or liberation war respectively
 
 ## Origins:
 - Origins which spawn other AI empires cannot be selected by randomly generated AI empires
