@@ -4,6 +4,7 @@
 ### [Auto-Upgrade Buildings](https://github.com/Alice0Rose/RoseTweaks/wiki/Auto%E2%80%90Upgrade-Buildings)
 ### [Bad Crisis, No Hyper Relay](https://github.com/Alice0Rose/RoseTweaks/wiki/Bad-Crisis,-No-Hyper-Relay)
 ### [Better Tech Automation](https://github.com/Alice0Rose/RoseTweaks/wiki/Better-Tech-Automation)
+### [Command Limit Remover](https://github.com/Alice0Rose/RoseTweaks/wiki/Command-Limit-Remover)
 ### [Defender of the Galaxy Crisis](https://github.com/Alice0Rose/RoseTweaks/wiki/Defender-of-the-Galaxy-Crisis)
 ### [Game Speed Scaling](https://github.com/Alice0Rose/RoseTweaks/wiki/Game-Speed-Scaling)
 ### [Juggernaut Rework](https://github.com/Alice0Rose/RoseTweaks/wiki/Juggernaut-Rework)
@@ -12,6 +13,7 @@
 ### [More Tradition Slots T33-A36](https://github.com/Alice0Rose/RoseTweaks/wiki/More-Tradition-Slots-T33%E2%80%90A36)
 ### [No More Starting Events](https://github.com/Alice0Rose/RoseTweaks/wiki/No-More-Starting-Events)
 ### [Reworked Cosmic Storms](https://github.com/Alice0Rose/RoseTweaks/wiki/Reworked-Cosmic-Storms)
+### [Ship Count Reducer](https://github.com/Alice0Rose/RoseTweaks/wiki/Ship-Count-Reducer)
 ### [Space Fauna Improvements](https://github.com/Alice0Rose/RoseTweaks/wiki/Space-Fauna-Improvements)
 ### [Universal Assimilation](https://github.com/Alice0Rose/RoseTweaks/wiki/Universal-Assimilation)
 
