@@ -7,6 +7,7 @@
 ### [Command Limit Remover](https://github.com/Alice0Rose/RoseTweaks/wiki/Command-Limit-Remover)
 ### [Defender of the Galaxy Crisis](https://github.com/Alice0Rose/RoseTweaks/wiki/Defender-of-the-Galaxy-Crisis)
 ### [Game Speed Scaling](https://github.com/Alice0Rose/RoseTweaks/wiki/Game-Speed-Scaling)
+### [Improved Precursors](https://github.com/Alice0Rose/RoseTweaks/wiki/Improved-Precursors)
 ### [Juggernaut Rework](https://github.com/Alice0Rose/RoseTweaks/wiki/Juggernaut-Rework)
 ### [More Tradition Slots T9-A12](https://github.com/Alice0Rose/RoseTweaks/wiki/More-Tradition-Slots-T9%E2%80%90A12)
 ### [More Tradition Slots T12-A15](https://github.com/Alice0Rose/RoseTweaks/wiki/More-Tradition-Slots-T12%E2%80%90A15)
