@@ -3,7 +3,7 @@ This mod buffs all of the precursors (except the Cybrex because they obviously d
 
 The changes to the precursors are as follows:
 - Vultaum:
-	- Homeworld changed to a tomb world and increased to size 35
+	- Homeworld changed to a tomb world and increased to size 30
 	- Vultaum Reality Computer gives +0.5 Society to Biologists and Engineering to Engineers
 	- Relic now gives -15% pop amenities usage and +5 stability
 
