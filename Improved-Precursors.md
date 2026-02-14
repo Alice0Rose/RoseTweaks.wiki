@@ -35,7 +35,7 @@ The changes to the precursors are as follows:
 	- Relic now gives -50% orbital bombardment damage and gives +25% monthly trade and -50% ship logistic upkeep
 
 # Compatibility
-This mod overrides a collection of files related to the precursors and their relics, but it should generally be compatible with other mods so long as they don't also override things related to the precursors.
+This mod overrides a collection of files related to the precursors and their relics, but it should generally be compatible with other mods so long as they don't also override things related to the precursors. This mod has built-in compatibility with "Guilli's Planet Modifiers and Features" :)
 
 common\buildings\05_research_buildings.txt
 - building_vultaum_reality_computer
