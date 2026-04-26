@@ -4,6 +4,7 @@
 ### [Auto-Upgrade Buildings](https://github.com/Alice0Rose/RoseTweaks/wiki/Auto%E2%80%90Upgrade-Buildings)
 ### [Bad Crisis, No Hyper Relay](https://github.com/Alice0Rose/RoseTweaks/wiki/Bad-Crisis,-No-Hyper-Relay)
 ### [Better Tech Automation](https://github.com/Alice0Rose/RoseTweaks/wiki/Better-Tech-Automation)
+### [Calm Behemoths](https://github.com/Alice0Rose/RoseTweaks/wiki/Calm-Behemoths)
 ### [Command Limit Remover](https://github.com/Alice0Rose/RoseTweaks/wiki/Command-Limit-Remover)
 ### [Defender of the Galaxy Crisis](https://github.com/Alice0Rose/RoseTweaks/wiki/Defender-of-the-Galaxy-Crisis)
 ### [Game Speed Scaling](https://github.com/Alice0Rose/RoseTweaks/wiki/Game-Speed-Scaling)
