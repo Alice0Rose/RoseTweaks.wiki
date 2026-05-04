@@ -9,6 +9,10 @@
 - Master Builders gives +1 building queue capacity.
 - Detox reduces terraforming time by 33% and there are twice as many toxic terraforming candidates.
 - Hydrocentric changes the Aquatic trait to buff all jobs instead of just worker jobs while also reducing amenities usage 
+- Reimplemented the Eternal Vigilance policy that build free defense platforms with the following balancing changes:
+	- Free cap reduced from 50% to 33%
+	- Full Spending Policy gives a -10% Monthly Alloys penalty
+	- Half Spending Policy gives a -5% Monthly Alloys penalty
 
 ## Astral Actions:
 - Summon Dimensional Fleet can no longer be used by AI empires.
@@ -35,7 +39,6 @@
 ## Fleet Management:
 - Maximum possible command limit raised from 500 to 10000
 - Default command limit raised from 50 to 100 
-- Fleet command limit repeatable tech gives +50 instead of +20 and has 10 levels instead of 5
 - Quantum Catapult windup no longer scales based on fleet size, to accommodate for higher command limit
 - Mercenary Enclaves cannot be created by AI empires to reduce lag
 - Gave Menacing Corvettes access to artillery combat computers
@@ -54,7 +57,7 @@
 - Shared Burdens and Worker Coop give +5% happiness and -5% empire size from pops
 - Idyllic Bloom gives your species the Bloomed trait from the start of the game and the Gaiaseeder blooms pops yearly and blooms more pops
 - Crusader Spirit gives +0.5 Unity from Soldiers
-- Sovereign Guardianship no longer requires the Militarist ethic, only requiring not being Fanatic Pacifist, and is slightly buffed in empires size reduction
+- Sovereign Guardianship no longer requires the Militarist ethic, only requiring not being Fanatic Pacifist, and is changed to +50% empire size from planets and -30% empire size from pops 
 - Superstitious Beliefs civic can be removed if you have over 500 of each science category
 - Superstitious Beliefs civic can't snipe your leaders with Bad Luck Event 6 anymore 
 - Tankbound has its portrait restrictions lifted to allow any necroid, toxoid, or aquatic and it no longer stops working if you synthetically ascended
@@ -98,7 +101,6 @@
 - Factions will now spawn after 2 years for all empires, regardless of if they've made contact with other empires, and will spawn immediately for Parliamentary System or Crowd Sourcing empires
 
 ## Techs:
-- Techs required for ascension will be heavily prioritized for AIs
 - Climate Restoration tech is more likely to show up if you have the Adaptability tradition
 - Switched order of Ecological Adaptation and Climate Restoration when given by events or agendas
 - Xenomorph tech no longer requires uplifting tech
@@ -112,7 +114,6 @@
 
 ## Traditions:
 - Aptitude given a +10% leader xp bonus
-- Synthetics gives -5% empire size from pops and -75% housing usage for Synthetic Virtual empires
 
 ## Traits:
 - Luminary ascension traits are reworked to all be similarly useful :D
@@ -169,6 +170,7 @@
 - Clone Vats now can be upgraded 4 times if you have the Cloning Ascension instead of having to waste 4 building slots on building 4 of them o.O
 - Nanite Harvesters now upgrade at a scaling rate based on midgame and endgame dates instead of a static 5 years (at default dates it's still every 5 years)
 - The Powered Exoskeletons tech is given for free when taking the Synthetic Evolution ascension perk if you don't already have it
+- Synthetic Virtuality gives a trait to pops that gives -10% empire size from pops and -50% housing usage upon finishing the authority event chain
 
 ## Zones:
 - Added a full food zone to energy districts on habitats that gives them double the food jobs but no energy jobs
