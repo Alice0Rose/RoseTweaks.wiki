@@ -6,8 +6,13 @@ Note that there will always be a one tech delay between activation or deactivati
 The edicts will also only show up once you have the ability to research the technologies they would remove, as to not clog the edict menu in the early game ^-^
 
 # Compatibility
-Because of the way this mod works, it has to override all technologies that the edicts affect, which are as follows:
+Because of the way this mod works, it has to override all technologies that the edicts affect (by default, all the infinite repeatables and the Cosmogenesis level 5 entry tech). This means the mod requires either a patch mod or detection code to work with other mods that modify these technologies or add other technologies. 
 
+The following mods already have built-in compatibility:
+- Gigastructural Engineering
+- Extra Ship Components NEXT
+
+The following technologies are overridden:
 #### common\technology\00_eng_tech_repeatable.txt
 - tech_repeatable_improved_tile_mineral_output
 - tech_repeatable_improved_military_station_damage
@@ -38,5 +43,29 @@ Because of the way this mod works, it has to override all technologies that the 
 - tech_repeatable_weapon_type_strike_craft_fire_damage
 - tech_repeatable_weapon_type_strike_craft_fire_rate
 
-To work with other mods that modify these technologies or add their own repeatable technologies, a patch mod or two-sided detection code is required. Below is one I've already created for Gigastructures, which can be used as a template for creating your own patch mods :)
-- [Gigastructural Engineering Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3394682592)
+#### common\technology\04_repeatables.txt
+- giga_tech_repeatable_dimensional_storage
+- giga_tech_repeatable_reduced_mega_building_time
+
+#### common\technology\12_asteroid_artillery.txt
+- giga_tech_repeatable_asteroid_artillery_upgrade
+
+#### common\technology\13_blokkat.txt
+- giga_tech_blokkat_society_repeatable
+- giga_tech_blokkat_physics_repeatable
+- giga_tech_blokkat_engineering_repeatable
+
+#### common\technology\14_defense_nexus_repeatables.txt
+- giga_tech_repeatable_defense_nexus_capacity_upgrade
+
+#### common\technology\esc_technology_biological.txt
+- esc_tech_repeatable_bio_damage
+- esc_tech_repeatable_bio_fire_rate
+
+#### common\technology\esc_technology_nanites.txt
+- esc_tech_repeatable_nanite_damage
+- esc_tech_repeatable_nanite_fire_rate
+
+#### common\technology\esc_technology_psionic.txt
+- esc_tech_repeatable_psionic_damage
+- esc_tech_repeatable_psionic_fire_rate
