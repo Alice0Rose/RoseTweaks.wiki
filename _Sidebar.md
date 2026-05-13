@@ -7,6 +7,7 @@
 ### [Calm Behemoths](https://github.com/Alice0Rose/RoseTweaks/wiki/Calm-Behemoths)
 ### [Command Limit Remover](https://github.com/Alice0Rose/RoseTweaks/wiki/Command-Limit-Remover)
 ### [Defender of the Galaxy Crisis](https://github.com/Alice0Rose/RoseTweaks/wiki/Defender-of-the-Galaxy-Crisis)
+### [Event Cheat Sheet](https://github.com/Alice0Rose/RoseTweaks/wiki/Event-Cheat-Sheet)
 ### [Game Speed Scaling](https://github.com/Alice0Rose/RoseTweaks/wiki/Game-Speed-Scaling)
 ### [Improved Precursors](https://github.com/Alice0Rose/RoseTweaks/wiki/Improved-Precursors)
 ### [Juggernaut Rework](https://github.com/Alice0Rose/RoseTweaks/wiki/Juggernaut-Rework)
