@@ -110,7 +110,7 @@
 - Added more designations to nanite worlds for Nanotech empires
 
 ## Policies:
-- Added 2 new Mutual Aid trade policies, one for food and one for minerals, which give more of their resource and energy than the default policy (0.3 and 0.3 instead of 0.2, 0.2, and 0.2)
+- Added 2 new Mutual Aid trade policies, one for food and one for minerals, which give more of their resource and energy than the default policy
 - Research Focus Policies from taking the Technological Ascendancy ascension perk now give a +100% draw chance and +5% type research speed if specialized
 
 ## Jobs:
