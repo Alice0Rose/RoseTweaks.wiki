@@ -10,7 +10,7 @@ The following changes have been made to the Juggernaut (and the Juggernaut CR):
 Additionally, the Juggernaut CR has the following changes from a regular Juggernaut:
 - Designated as a ship instead of a starbase, allowing it to be added to fleets with other ships and equipped with Afterburners
 - Shipyards are removed, but has a hull and armor repair aura to allow system-wide repairs
-- Given an additional +40% multiplier to armor and shield health and a +20% multiplier to weapon damage (totaling +150% armor and shield health and +100% weapon damage respectively)
+- Given an additional +40% multiplier to armor and shield health and a +20% multiplier to weapon damage (totaling +80% armor and shield health and +40% weapon damage respectively)
 
 # Compatibility
 This mod overwrites the Juggernaut (duhh), a few triggers related to the Juggernaut, and a few events related to the Juggernaut (files listed below). This mean's it's pretty unlikely it'll cause issues with any other mods unless they add to or modify Juggernaut functionality! ^-^
