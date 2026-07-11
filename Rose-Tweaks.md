@@ -221,3 +221,5 @@
 - Fixed Justice Complex & upgrade FE building not giving 25%/50% automation for enforcers
 - Fixed orbital rings not checking if there was already an orbital ring on the planet before letting you start construction
 - Fixed clones not regaining the Backup Clone trait if the cloning path is chosen for the 2nd flexible tradition and you have a cloning authority
+- Fixed Devastator Cannon not devastating (or shooting at all lol) by removing the firing arc and removing the min range
+
