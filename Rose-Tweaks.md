@@ -1,3 +1,4 @@
+# Changes
 ## Armies:
 - Machine armies (Individualistic and Machine Intelligence) are linked to species, making them affected by species traits.
 - Synthetic empires have access to Individualistic machine armies and associated technologies.
@@ -213,7 +214,7 @@
 ## Zones:
 - Added a full food zone to energy districts on habitats that gives them double the food jobs but no energy jobs
 
-## Fixes:
+# Fixes:
 - Removes the alloy cost and upkeep of T2 Spikespores
 - Fixed Scorched World Heralds not having a Casus Beli to attack Fallen Empires
 - Fixed assimilation sometimes getting pops stuck in the wrong strata
