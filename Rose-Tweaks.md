@@ -224,3 +224,5 @@
 - Fixed clones not regaining the Backup Clone trait if the cloning path is chosen for the 2nd flexible tradition and you have a cloning authority
 - Fixed Devastator Cannon not devastating (or shooting at all lol) by removing the firing arc and removing the min range
 
+# Credits
+- Russian localization by Rild2
