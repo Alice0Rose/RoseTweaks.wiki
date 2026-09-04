@@ -3,6 +3,7 @@
 ### [Ascension Trait Fix](https://github.com/Alice0Rose/RoseTweaks/wiki/Ascension-Trait-Fix)
 ### [Auto-Upgrade Buildings](https://github.com/Alice0Rose/RoseTweaks/wiki/Auto%E2%80%90Upgrade-Buildings)
 ### [Bad Crisis, No Hyper Relay](https://github.com/Alice0Rose/RoseTweaks/wiki/Bad-Crisis,-No-Hyper-Relay)
+### [Balanced Eternal Vigilance](https://github.com/Alice0Rose/RoseTweaks/wiki/Balanced-Eternal-Vigilance)
 ### [Better Tech Automation](https://github.com/Alice0Rose/RoseTweaks/wiki/Better-Tech-Automation)
 ### [Calm Behemoths](https://github.com/Alice0Rose/RoseTweaks/wiki/Calm-Behemoths)
 ### [Command Limit Remover](https://github.com/Alice0Rose/RoseTweaks/wiki/Command-Limit-Remover)
