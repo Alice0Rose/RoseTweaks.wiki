@@ -1,11 +1,11 @@
 # Features
-This mod reworks cosmic storms to be less impactful and significantly less punishing if you choose not to interact with them. This is done by removing devastation from all storms except Nexus storms, making Planetary Shields more effective and reducing the negatives of storms, reducing and changing the modifiers for all storms, and making Nexus storms unable to spawn naturally and restricted to specific events like the Storm Chasers final situation or the adAkkaria heckin angy relic.
+This mod reworks cosmic storms to be less impactful and significantly less punishing if you choose not to interact with them. This is done by removing devastation from all storms except Nexus storms, making Planetary Shields more effective at reducing the negatives of storms, reducing and changing the modifiers for all storms, and making Nexus storms unable to spawn naturally and restricted to specific events like the Storm Chasers final situation or the adAkkaria super evil relic.
 
 A detailed breakdown of all storm effects (with reduced negatives from Planetary Shields shown in parentheses) follows:
 - Electrical Storm
 	- Planets:
 		- +5% Resources from Jobs
-		- +25% (+10%) job upkeep 
+		- +15% (+5%) job upkeep 
 	- Ships:
 		- +25% Sublight speed
 	- Aftermath:
@@ -15,7 +15,7 @@ A detailed breakdown of all storm effects (with reduced negatives from Planetary
 - Particle Storm
 	- Planets:
 		- +0.1 Volatile motes from Farmers, Miners, and Technicians
-		- +25% (+10%) job upkeep 
+		- +15% (+5%) job upkeep 
 	- Ships:
 		- +0.25 Unity per ship in the storm
 		- +15% (+5%) Ship upkeep
@@ -30,7 +30,7 @@ A detailed breakdown of all storm effects (with reduced negatives from Planetary
 		- +25% Entertainer Output
 		- +25% Administrator Output
 		- +0.25 (+0.1) Consumer Goods for Individualistic or Energy for Gestalt upkeep for Farmers, Miners, and Technicians
-		- +25% (+10%) job upkeep 
+		- +15% (+5%) job upkeep 
 	- Ships:
 		- +5% Sublight speed per ship size
 		- -2.5% (0%) Ship weapons damage per ship size
@@ -43,7 +43,7 @@ A detailed breakdown of all storm effects (with reduced negatives from Planetary
 		- -75% Metallurgist Upkeep
 		- +50% (+10%) Station upkeep
 		- -25% (-10%) Planetary build speed
-		- +25% (+10%) job upkeep
+		- +15% (+5%) job upkeep
 	- Ships:
 		- -15% Ship upkeep
 		- -15% (-5%) Ship build speed
@@ -55,7 +55,7 @@ A detailed breakdown of all storm effects (with reduced negatives from Planetary
 	- Planets:
 		- +75% Mining station output
 		- +125% Research station output
-		- +25% (+10%) job upkeep
+		- +15% (+5%) job upkeep
 	- Ships:
 		- Disables cloaking
 	- Aftermath:
@@ -73,7 +73,7 @@ A detailed breakdown of all storm effects (with reduced negatives from Planetary
 		- +15% (+5%) Entertainer upkeep
 		- +15% (+5%) Administrator upkeep
 		- Lowers Intel
-		- +25% (+10%) job upkeep
+		- +15% (+5%) job upkeep
 	- Ships:
 		- Can cross closed borders
 		- -15% (-5%) Sublight speed
@@ -93,7 +93,7 @@ A detailed breakdown of all storm effects (with reduced negatives from Planetary
 			- Shattered World with a 1-5 Minerals deposit
 			- Shrouded World with a 1-5 Zro deposit
 			- Nanite World with a 1 Nanites deposit
-		- +25% (+10%) job upkeep
+		- +15% (+5%) job upkeep
 	- Ships:
 		- Empire hasn't breached the Shroud:
 			- +5% Evasion
