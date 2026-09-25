@@ -1,6 +1,8 @@
 # Features
 This mod reworks cosmic storms to be less impactful and significantly less punishing if you choose not to interact with them. This is done by removing devastation from all storms except Nexus storms, making Planetary Shields more effective at reducing the negatives of storms, reducing and changing the modifiers for all storms, and making Nexus storms unable to spawn naturally and restricted to specific events like the Storm Chasers final situation or the adAkkaria super evil relic.
 
+Also all Galactic Community resolutions related to Cosmic Storms are removed by this mod :D
+
 A detailed breakdown of all storm effects (with reduced negatives from Planetary Shields shown in parentheses) follows:
 - Electrical Storm
 	- Planets:
