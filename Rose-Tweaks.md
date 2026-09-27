@@ -1,28 +1,26 @@
 # Changes
 ## Armies:
-- Machine armies (Individualistic and Machine Intelligence) are linked to species, making them affected by species traits.
-- Synthetic empires have access to Individualistic machine armies and associated technologies.
+- Machine armies (Individualistic and Machine Intelligence) are linked to species, making them affected by species traits
+- Synthetic empires have access to Individualistic machine armies and associated technologies
 - Nanotech empires have access to Nanite Swarm armies which are similar to warforms but cost nanites and are faster to create
 
 ## Ascension Perks:
 - Machine empires (gestalt and individualistic) can take Psionic Ascension as their 3rd AP instead of 4th
-- Executive Vigor gives +2 sector size.
-- Transcendent Learning gives +10% leader lifespan.
-- Master Builders gives +1 building queue capacity.
-- Detox reduces terraforming time by 33% and there are twice as many toxic terraforming candidates.
+- Executive Vigor gives +2 sector size or +20% arkship action speed if nomad
+- Transcendent Learning gives +10% leader lifespan and -35% leader upkeep
+- Master Builders gives +1 building queue capacity
+- Detox reduces terraforming time by 33% and there are twice as many toxic terraforming candidates
 - Hydrocentric changes the Aquatic trait to buff all jobs instead of just worker jobs while also reducing amenities usage 
-- Eternal Vigilance unlocks a policy that builds free defense platforms every 9 months up to 33% of the platform cap at the cost of a percentage of Monthly Alloys
-- Paladin ships scale their health and damage with crisis strength while a crisis is active
+- Paladin ships scale their health, damage, and disengagement chance with crisis strength while a crisis is active
 
 ## Astral Actions:
-- Summon Dimensional Fleet can no longer be used by AI empires.
+- Summon Dimensional Fleet can no longer be used by AI empires
 
 ## Components:
-- Added Advanced Bomber Wings (along with versions for bio ships and space fauna) which have equivalent stats to Advanced Strike Craft, but only target enemy ships, ignoring other strike craft. Unlocked alongside tier 3 strike craft with the corresponding tech.
+- Added Advanced Bomber Wings (along with versions for bio ships and space fauna) which have equivalent stats to Advanced Strike Craft, but only target enemy ships, ignoring other strike craft. Unlocked alongside tier 3 strike craft with the corresponding tech
 
 ## Agendas:
 - Leadership Conditioning (Aptitude agenda) removes all negative traits from one of your council members (randomly chosen from the councilors with at least 1 negative trait) when launched
-- Ascension tech agendas are heavily prioritized by AIs, pushing them to complete their ascensions more reliably and quickly than vanilla
 - Psionic Supremacy agenda is available to psionic individualistic machines
 - Nanotech Unstoppable Swarm agenda includes Nanite Interdictors too
 
@@ -30,13 +28,12 @@
 - The "Abandon Colony" Decision can be used to instantly resettle all pops from a planet (distributed to all other planets), destroy all buildings and districts, and destroy the colony at the cost of Energy Credits and Unity
 - The "Construct Orbital Ring" Decision can be used to construct an orbital ring from the planet's build queue instead of with a construction ship. There are 3 versions for each of the orbital ring tiers
 - The "Create Natural Arcologies" Decision can be used to add most of the features of Ecumonopli to Gaia worlds, Ocean worlds with the Hydrocentric Ascension Perk, Volcanic worlds with the Planet Forgers civic or T3 of Galactic Hyperthermia, or any natural world with the Environmentalist Civic
-- The "Create Ringworld Arcologies" Decision can be used to add 6 district slots to a Ringworld, and is only accessible if you have the Arcology Project AP (or the Master Builders AP if gestalt)
+- The "Create Ringworld Arcologies" Decision can be used to add 5 district slots to a Ringworld, and is only accessible if you have the Arcology Project AP (or the Master Builders AP if gestalt)
 - "Subsume World" agenda can be used by nanotech empires on their capital, and also give a clump of nanites on completion based on world size along wit doing less devastation
 - Shutdown Servers decision for Virtual empires also destroys orbital rings to prevent outliner spam
 
 ## Diplomacy:
 - Vassalization acceptance scales much higher (up to +1000) based on the power difference between empires
-- Vassalization acceptance loss scales less with distance, making vassalization across large distances easier
 
 ## Fleet Management:
 - Maximum possible command limit raised from 500 to 10000
@@ -75,7 +72,7 @@
 ## Civics:
 - Technocracy gives +0.5 Unity per researcher
 - Shadow Council gives +15% council agenda speed and +50% election term instead of election variance
-- Miners Guild gives +0.5 unity per miner
+- Miners Guild gives +1 unity per miner
 - Shared Burdens and Worker Coop give +5% happiness and -5% empire size from pops
 - Idyllic Bloom gives your species the Bloomed trait from the start of the game and the Gaiaseeder blooms pops yearly and blooms more pops
 - Crusader Spirit gives +0.5 Unity from Soldiers
@@ -152,32 +149,33 @@
 	- Cybernetic: 
 		- Leader pool size +1
 		- Leader cap for all categories +2
-		- Leader XP gain +25%
-		- Resources from jobs +10%
-		- Cyborg happiness +10%
-		- Non-Cyborg happiness -15%
-		- Pop growth speed +20%
+		- Leader XP gain +20%
+		- Job Efficiency for Cybernetic Pops +5%
+		- Cyborg happiness +5%
+		- Non-Cyborg happiness -10%
+		- Pop growth speed +15%
+		- -70% XP gain for Luminary (effectively -50% due to +20% bonus)
 	- Psionic:
 		- Renamed to "Shroudbound" 
 		- Description changed to better fit Shadows of the Shroud lore
 		- Available alongside the Chosen/Shroudshaper trait
 		- Monthly influence +2
-		- Resources from jobs +20%
-		- Non-psionic happiness -20%
-		- Governing ethics attraction +25%
-		- Crime -20
+		- Job Efficiency for Psionic Pops +10%
+		- Non-psionic happiness -15%
+		- Governing ethics attraction +15%
+		- Crime -15
 		- Decryption and encryption +2
 	- Synthetic:
-		- Resources from jobs +25%
+		- Job Efficiency for Robotic Pops +15%
 		- Ethics shift speed +25%
 		- Mechanical pop assembly +1
-		- Pop happiness -15%
+		- Pop happiness -10%
 	- Genetic:
 		- Biological species trait points and picks +2
 		- Modify species cost -20%
-		- Organic pop assembly +1.5
-		- Organic pop assembly +25%
-		- Pop growth speed -15%
+		- Organic pop assembly +1
+		- Organic pop assembly +15%
+		- Pop growth speed -10%
 - Psionic starting traits are available to all portraits :)
 - Added the Revered trait which gives +40 lifespan for 2 trait points
 - Added Inflexible Chassis trait for robots which reduces minimum habitability by 25% for +2 trait points
@@ -207,6 +205,7 @@
 - Clone Vats now can be upgraded 4 times if you have the Cloning Ascension instead of having to waste 4 building slots on building 4 of them o.O
 - Nanite Harvesters now upgrade at a scaling rate based on midgame and endgame dates instead of a static 5 years (at default dates it's still every 5 years)
 - Synthetic Virtuality gives a trait to pops that gives -10% empire size from pops and -50% housing usage upon finishing the authority event chain
+- Nanite Interdictors now have an Artillery section without hangers but with more L slots
 
 ## Special Projects:
 - Adds a special project when you control Terminal Egress to destroy all other L-Gates except for one, limiting access to the L-Cluster
@@ -215,14 +214,12 @@
 - Added a full food zone to energy districts on habitats that gives them double the food jobs but no energy jobs
 
 # Fixes:
-- Removes the alloy cost and upkeep of T2 Spikespores
 - Fixed Scorched World Heralds not having a Casus Beli to attack Fallen Empires
 - Fixed assimilation sometimes getting pops stuck in the wrong strata
 - Fixed being spammed by the event to win with Behemoth Crisis if you decided to wait until you complete the win special project
 - Fixed Cybernetic Creed not setting the correct founder species after cyberization if the Unified Creeds option was chosen
 - Fixed Justice Complex & upgrade FE building not giving 25%/50% automation for enforcers
 - Fixed orbital rings not checking if there was already an orbital ring on the planet before letting you start construction
-- Fixed clones not regaining the Backup Clone trait if the cloning path is chosen for the 2nd flexible tradition and you have a cloning authority
 - Fixed Devastator Cannon not devastating (or shooting at all lol) by removing the firing arc and removing the min range
 
 # Credits
