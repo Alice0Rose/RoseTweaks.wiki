@@ -22,6 +22,7 @@
 ### [Reworked Stellar Cannon](https://github.com/Alice0Rose/RoseTweaks/wiki/Reworked-Stellar-Cannon)
 ### [Space Fauna Improvements](https://github.com/Alice0Rose/RoseTweaks/wiki/Space-Fauna-Improvements)
 ### [Universal Assimilation](https://github.com/Alice0Rose/RoseTweaks/wiki/Universal-Assimilation)
+### [Unlocked Phenotype Traits](https://github.com/Alice0Rose/RoseTweaks/wiki/Unlocked-Phenotype-Traits)
 
 # Deprecated and Outdated Mods
 ### [Rose Tweaks](https://github.com/Alice0Rose/RoseTweaks/wiki/Rose-Tweaks-(v3.14))
