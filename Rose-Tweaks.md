@@ -237,6 +237,8 @@
 - Fixed Devastator Cannon not devastating (or shooting at all lol) by removing the firing arc and removing the min range
 - Fixed the script value low_habitability_bureaucrat_workforce for Fire Cult to allow it to scale with negative habitability again
 - Fixed a few Under One Rule events/effects which could lead to duplicate or no civics
+- Fixed Telepath Drones not having the same job priority as regular Telepaths
+- Fixed Subterfuge finisher infiltration refund not working
 
 # Credits
 - Russian localization by Rild2
