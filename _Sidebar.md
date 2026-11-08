@@ -8,6 +8,7 @@
 ### [Calm Behemoths](https://github.com/Alice0Rose/RoseTweaks/wiki/Calm-Behemoths)
 ### [Command Limit Remover](https://github.com/Alice0Rose/RoseTweaks/wiki/Command-Limit-Remover)
 ### [Event Cheat Sheet](https://github.com/Alice0Rose/RoseTweaks/wiki/Event-Cheat-Sheet)
+### [Excess Virtual Pop Fix](https://github.com/Alice0Rose/RoseTweaks/wiki/Excess-Virtual-Pop-Fix)
 ### [Game Speed Scaling](https://github.com/Alice0Rose/RoseTweaks/wiki/Game-Speed-Scaling)
 ### [Improved Precursors](https://github.com/Alice0Rose/RoseTweaks/wiki/Improved-Precursors)
 ### [Juggernaut Rework (Combat)](https://github.com/Alice0Rose/RoseTweaks/wiki/Juggernaut-Rework-(Combat))
