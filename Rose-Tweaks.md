@@ -97,7 +97,9 @@
 - Removed the Spiritualist requirement for Ascensionist for individualist empires
 - Entropy Drinkers' pop growth reduction of all the edicts is halved and there is now a note on the tooltip of the edicts communicating that the number of Energy Thralls reduces the pop growth reduction
 - Secret Societies gives -25% operation infiltration cost
-- Gift of the Eater (from Chosen civic) gives +15% Naval Cap alongside +10% Fleet Capacity
+- Chosen's Gift of the Eater gives +15% Naval Cap alongside +10% Fleet Capacity
+- Megacity Architechs had the +3 district bonus moved from the Urban Expansion Frame modifier to the civic
+- Megacity Architechs Urban Expansion Frame modifier is removed when a planet is upgraded to an ecumonopolis
 
 ## Origins:
 - Origins which spawn other AI empires cannot be selected by randomly generated AI empires
@@ -245,6 +247,7 @@
 - Fixed Subterfuge finisher infiltration refund not working
 - Fixed the Utopian Communal Housing building that Pacifist Shared Burdens empires start with having a Rare Crystal upkeep that cannot be paid (only applies to the one you start with)
 - Fixed the tooltip for Exotic Metabolism so its not so janky
+- Fixed being unable to put Galactic Halls and Orbital Rings on the same planets
 
 # Credits
 - Russian localization by Rild2
