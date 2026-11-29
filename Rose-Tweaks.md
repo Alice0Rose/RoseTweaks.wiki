@@ -98,8 +98,8 @@
 - Entropy Drinkers' pop growth reduction of all the edicts is halved and there is now a note on the tooltip of the edicts communicating that the number of Energy Thralls reduces the pop growth reduction
 - Secret Societies gives -25% operation infiltration cost
 - Chosen's Gift of the Eater gives +15% Naval Cap alongside +10% Fleet Capacity
-- Megacity Architechs had the +3 district bonus moved from the Urban Expansion Frame modifier to the civic
-- Megacity Architechs Urban Expansion Frame modifier is removed when a planet is upgraded to an ecumonopolis
+- Megacity Architects had the +3 district bonus moved from the Urban Expansion Frame modifier to the civic
+- Megacity Architects Urban Expansion Frame modifier is removed when a planet is upgraded to an ecumonopolis
 
 ## Origins:
 - Origins which spawn other AI empires cannot be selected by randomly generated AI empires
