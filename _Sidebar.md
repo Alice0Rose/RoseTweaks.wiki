@@ -11,6 +11,7 @@
 ### [Excess Virtual Pop Fix](https://github.com/Alice0Rose/RoseTweaks/wiki/Excess-Virtual-Pop-Fix)
 ### [Game Speed Scaling](https://github.com/Alice0Rose/RoseTweaks/wiki/Game-Speed-Scaling)
 ### [Improved Precursors](https://github.com/Alice0Rose/RoseTweaks/wiki/Improved-Precursors)
+### [Job Automation Disabler](https://github.com/Alice0Rose/RoseTweaks/wiki/Job-Automation-Disabler)
 ### [Juggernaut Rework (Combat)](https://github.com/Alice0Rose/RoseTweaks/wiki/Juggernaut-Rework-(Combat))
 ### [Juggernaut Rework (Shipyards)](https://github.com/Alice0Rose/RoseTweaks/wiki/Juggernaut-Rework-(Shipyards))
 ### [More Tradition Slots T9-A12](https://github.com/Alice0Rose/RoseTweaks/wiki/More-Tradition-Slots-T9%E2%80%90A12)
