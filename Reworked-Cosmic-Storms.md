@@ -1,7 +1,7 @@
 # Features
 This mod reworks cosmic storms to be less impactful and significantly less punishing if you choose not to interact with them. This is done by removing devastation from all storms except Nexus storms, making Planetary Shields more effective at reducing the negatives of storms, reducing and changing the modifiers for all storms, and making Nexus storms unable to spawn naturally and restricted to specific events like the Storm Chasers final situation or the adAkkaria super evil relic.
 
-Also all Galactic Community resolutions related to Cosmic Storms are removed by this mod :D
+Additionally, all Galactic Community resolutions related to Cosmic Storms are removed by this mod because they tend to clog up the the resolution queue and don't really do anything aside from giving some of the techs. Speaking of techs, this mod makes the Storm Manipulation tech able to show up even if you haven't encountered enough storms, preventing you from getting locked out of the ascension perk due to bad luck :)
 
 A detailed breakdown of all storm effects (with reduced negatives from Planetary Shields shown in parentheses) follows:
 - Electrical Storm
@@ -199,3 +199,6 @@ localisation\english\cosmic_storms_l_english.yml
 - solar_storm_aftermath_modifier_tooltip
 - celestial_storm_aftermath_modifier_tooltip
 - shroud_storm_aftermath_modifier_tooltip
+
+common\technology\00_cosmic_storm_tech.txt
+- tech_storm_manipulation
