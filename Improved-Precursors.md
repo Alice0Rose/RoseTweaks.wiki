@@ -53,7 +53,10 @@ common\relics\relics.txt
 
 common\solar_system_initializers\ancient_relics_initializers.txt
 - Zrocursor_system
+- relic_system_4 (unmodified, but must be overridden due to v4.6 bug)
 - last_baol_system
+- mechanocalibrator_system (unmodified, but must be overridden due to v4.6 bug)
+- rubricator_system (unmodified, but must be overridden due to v4.6 bug)
 
 common\solar_system_initializers\cosmic_storm_initializers.txt
 - weathermanipulators_home_system
@@ -65,6 +68,8 @@ common\solar_system_initializers\prescripted_species_systems.txt
 - yuhtaan_system
 - fen_habbanis_system
 - irass_system
+- cybrex_system (unmodified, but must be overridden due to v4.6 bug)
+- ai_titawin_init (unmodified, but must be overridden due to v4.6 bug)
 
 common\static_modifiers\10_static_modifiers_ancient_relics.txt
 - yuht_cryo_core
