@@ -100,6 +100,7 @@
 - Chosen's Gift of the Eater gives +15% Naval Cap alongside +10% Fleet Capacity
 - Megacity Architects had the +3 district bonus moved from the Urban Expansion Frame modifier to the civic
 - Megacity Architects Urban Expansion Frame modifier is removed when a planet is upgraded to an ecumonopolis
+- Relentless Industrialist Coordinated Fulfillment buildings significantly buffed and made incompatible with Catalytic Reprocessing. T1 building gives +0.75 Alloys and +1.5 Consumer Goods (+1 and +2 respectively with Full Steam Ahead) and T2 building gives +1.5 Alloys and +2.25 Consumer Goods (+1.75 and +2.75 respectively with Full Steam Ahead)
 
 ## Origins:
 - Origins which spawn other AI empires cannot be selected by randomly generated AI empires
@@ -249,6 +250,7 @@
 - Fixed the Utopian Communal Housing building that Pacifist Shared Burdens empires start with having a Rare Crystal upkeep that cannot be paid (only applies to the one you start with)
 - Fixed the tooltip for Exotic Metabolism so its not so janky
 - Fixed being unable to put Galactic Halls and Orbital Rings on the same planets
+- Fixed Chamber of Defense on Galactic Halls giving mineral upkeep to Catalytic Reprocessing empires instead of food upkeep
 
 # Credits
 - Russian localization by Rild2
