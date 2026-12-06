@@ -11,7 +11,7 @@ The changes to the precursors are as follows:
 
 - Yuht:
 	- Homeworld changed to a tomb world and increased to size 35
-	- Relic now gives the -25% ship upkeep permenantly and when actived gives +1 planet build queue
+	- Relic now gives the -25% ship upkeep permanently and when activated gives +1 planet build queue
 
 - First League:
 	- Homeworld increased to size 30 and given a decision for Hive and Machine empires to convert it to a Hive/Machine world
@@ -28,13 +28,13 @@ The changes to the precursors are as follows:
 - Baol:
 	- Homeworld increased to size 35
 	- Relic now gives +15% pop growth and mechanical assembly (or +25% society research for Wilderness empires)
-	- Completeing the Secrets of the Baol special project now gives Terrestrial Sculpting and Ecological Adaptation techs and gives Climate Restoration as a guarenteed research option
+	- Completing the Secrets of the Baol special project now gives Terrestrial Sculpting and Ecological Adaptation techs and gives Climate Restoration as a guaranteed research option
 
 - adAkkaria:
 	- Final event choice between freeing and keeping the souls now changes the homeworld to a size 30 gaia world if you free the souls or changes the homeworld to a tomb world of size 20 if you don't
 
 - Inetians:
-	- Precursor system now has 3 habitable worlds, each size 25
+	- Precursor system now has 3 habitable worlds, each size 23
 	- Relic now gives -50% orbital bombardment damage and gives +25% monthly trade and -50% ship logistic upkeep
 
 # Compatibility
