@@ -1,5 +1,5 @@
 # Features
-This mod buffs all of the precursors (except the Cybrex because they obviously don't need any buffs) to make them all roughly equal in value. The goal of this mod is to make hunting down your precursor's artifacts and finishing their quest an important part of every match, not just the ones you get lucky enough to roll the Cybrex :P
+This mod buffs all of the precursors (except the Cybrex because they obviously don't need any buffs) to make them all roughly equal in value. The goal of this mod is to make hunting down your precursor's artifacts and finishing their quest an important part of every playthrough, not just the ones you get lucky enough to roll the Cybrex :P To ensure you can take advantage of the buffed home systems of the precursors, they also spawn much closer to your capital system.
 
 Additionally, this mod gives Nomadic empires +5 Max Districts to all their arkships once they finish a precursor to make up for them not being able to use the precursor planets ^^
 
@@ -71,12 +71,27 @@ common\solar_system_initializers\prescripted_species_systems.txt
 - cybrex_system (unmodified, but must be overridden due to v4.6 bug)
 - ai_titawin_init (unmodified, but must be overridden due to v4.6 bug)
 
+common\special_projects\03_projects_cosmic_storms.txt
+- INETIAN_PROJECTS_01
+
 common\static_modifiers\10_static_modifiers_ancient_relics.txt
 - yuht_cryo_core
+
+events\ancient_relics_arcsite_events_1.txt
+- ancrel.14
+- ancrel.2014
 
 events\ancient_relics_arcsite_events_2.txt
 - ancrel.10300
 
+events\precursor_events.txt
+- precursor.98
+- precursor.598
+- precursor.1098
+- precursor.1598
+- precursor.2098
+
 events\precursor_events_cosmic_storms.txt
+- cstorms.2230
 - cstorms.2350
 - cstorms.2355
