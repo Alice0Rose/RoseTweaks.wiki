@@ -116,6 +116,8 @@
 - Under One Rule ending event A New Age fixed to not trigger until reformists are gone and given a failsafe trigger, while also being changed to shift you to egalitarian if you chose to give power to the people, with an additional option for authoritarian empires added to let them shift to oligarchy without shifting to egalitarian
 - Under One Rule English localisation fixed in certain events
 - Great Mosaic now has an event to focus your empires ethics on your ruling ethics, removing the innate +1 to all ethics after a few years of the start of the game
+- Warmongers upkeep increase is prevented by any war or crisis and is decreased to +15%
+- Warmongers Wartime Modifiers last for 3 years and are more reliably triggered
 
 ## Opinion Modifiers:
 - Fallen Empires dislike you 5x less for researching their tech if you aren't Cosmogenesis, since you aren't as much of a threat ;)
@@ -198,7 +200,11 @@
 - Added Hardwired trait for robots which increases resettlement cost by 200% and prevents pops from auto-resettling for +3 trait points
 - Added Nanotech Enhancements trait for the main species and its leaders of nanotech empires
 - Increased number of destiny trait choices from 3 to 4 at level 8
-- Dark Matter engines production changed from +20% to 30%
+- Fixed inconsistent tooltips for multiple Machine traits
+- Dark Matter Engines buffed from 20% -> 30%
+- Matrix Trading buffed from 20% -> 30%
+- Mote Powered Tools buffed from 20% -> 25%
+- Biomimetic Assembly buffed from 20% -> 25%
 
 ## Politics:
 - Egalitarian governments that become Galactic Emperor maintain their ethics
