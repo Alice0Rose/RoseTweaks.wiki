@@ -101,6 +101,8 @@
 - Megacity Architects had the +3 district bonus moved from the Urban Expansion Frame modifier to the civic
 - Megacity Architects Urban Expansion Frame modifier is removed when a planet is upgraded to an ecumonopolis
 - Relentless Industrialist Coordinated Fulfillment buildings significantly buffed and made incompatible with Catalytic Reprocessing. T1 building gives +0.75 Alloys and +1.5 Consumer Goods (+1 and +2 respectively with Full Steam Ahead) and T2 building gives +1.5 Alloys and +2.25 Consumer Goods (+1.75 and +2.75 respectively with Full Steam Ahead)
+- Warmongers upkeep increase is prevented by any war or crisis and is decreased to +15%
+- Warmongers Wartime Modifiers replaced with War Momentum, which gives a static bonus that gains more time with every battle, proportional to the relative power of the opponent
 
 ## Origins:
 - Origins which spawn other AI empires cannot be selected by randomly generated AI empires
